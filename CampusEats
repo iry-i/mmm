@@ -1,0 +1,22 @@
+# CampusEats
+
+An open-source web app where students check today's cafeteria menu and rate dishes.
+
+## Features
+* View today's cafeteria menu.
+* Rate dishes.
+
+## Tech Stack
+* Python 3.11+
+* Flask
+* SQLite
+
+## Requirements
+* Python 3.11 or newer installed on your computer.
+
+## Installation
+
+```bash
+git clone [https://github.com/example/campuseats.git](https://github.com/example/campuseats.git)
+cd campuseats
+pip install -r requirements.txt
